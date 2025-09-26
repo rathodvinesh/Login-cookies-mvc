@@ -1,0 +1,59 @@
+﻿
+@model RegisterViewModel
+@{
+    ViewData["Title"] = "Register";
+}
+
+<section class="pb-4">
+    <div class="border rounded-5">
+        <section class="w-100 p-4 d-flex justify-content-center pb-4">
+            <div style="width: 26rem;">
+                <form method="post">
+                    <div class="text-center mb-3">
+                        <h2>Register Page</h2>
+                        <!-- Social buttons (optional) -->
+                    </div>
+
+                    @* <p class="text-center">or:</p> *@
+
+                    <div class="form-outline mb-4">
+                        <input asp-for="@Model.Name" class="form-control" />
+                        <label class="form-label" asp-for="@Model.Name">Name</label>
+                        <span asp-validation-for="@Model.Name" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-outline mb-4">
+                        <input asp-for="@Model.UserName" class="form-control" />
+                        <label class="form-label" asp-for="@Model.UserName">Username</label>
+                        <span asp-validation-for="@Model.UserName" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-outline mb-4">
+                        <input asp-for="@Model.Email" class="form-control" />
+                        <label class="form-label" asp-for="@Model.Email">Email</label>
+                        <span asp-validation-for="@Model.Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-outline mb-4">
+                        <input asp-for="@Model.Password" class="form-control" />
+                        <label class="form-label" asp-for="@Model.Password">Password</label>
+                        <span asp-validation-for="@Model.Password" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-outline mb-4">
+                        <input asp-for="@Model.ConfirmPassword" class="form-control" />
+                        <label class="form-label" asp-for="@Model.ConfirmPassword">Repeat password</label>
+                        <span asp-validation-for="@Model.ConfirmPassword" class="text-danger"></span>
+                    </div>
+
+                    @* <div class="form-check d-flex justify-content-center mb-4">
+                        <input type="checkbox" class="form-check-input me-2" required />
+                        <label class="form-check-label">I agree to the terms</label>
+                    </div> *@
+
+                    <button type="submit" class="btn btn-primary btn-block mb-3">Register</button>
+                </form>
+            </div>
+        </section>
+    </div>
+</section>
